@@ -27,7 +27,7 @@ The GitHub build and the AppSource/PPAC build are the same solution. They share 
 ## Requirements and constraints
 
 - **Build a managed solution.** AppSource installs a managed solution, and Dataverse blocks importing an unmanaged solution over a managed one. Build the **Release** configuration, because `dotnet build` on its own produces an unmanaged solution, which Dataverse rejects.
-- **Use a version that's the same or higher.** The template-app source is `1.0.3.3`, and the Common Data Model source is `3.1.3.4`. Increase the version if the installed version is higher.
+- **Use a version that's the same or higher.** The template-app source is `1.1.0.0`, and the Common Data Model source is `3.2.0.0`. Both are higher than the last AppSource releases, so importing them upgrades an AppSource installation in place. Increase the version if the installed version is higher.
 - **Migrate `NonprofitCore` first.** Keep it installed and compatible before you migrate the apps that depend on it.
 - **Preserve the exact identity.** Keep the unique name, publisher, and prefix. Renaming creates duplicate tables and orphans data.
 - **Plan for removed components.** Applying an upgrade removes components that were deleted between versions. Rehearse in a sandbox and back up first.
@@ -41,6 +41,20 @@ There are no versioning scripts in this repository. Edit the `<Version>` element
 - `Fundraising/Solution/Other/Solution.xml`
 - `GrantManagement/Solution/Other/Solution.xml`
 - `OutcomeManagement/Solution/Other/Solution.xml`
+
+### Open-source version ranges
+
+Builds from this repository use version ranges that are higher than the last AppSource release, so they can be told apart from AppSource installations and always upgrade them in place.
+
+| Solution | Unique name | Last AppSource version | Open-source version |
+| --- | --- | --- | --- |
+| Common Data Model for Nonprofits | `NonprofitCore` | `3.1.3.5` | `3.2.0.0` |
+| Fundraising | `SocialImpactFundraising` | `1.0.3.3` | `1.1.0.0` |
+| Grant Management | `SocialImpactGrants` | `1.0.3.3` | `1.1.0.0` |
+| Outcome Management | `SocialImpactOutcomes` | `1.0.3.3` | `1.1.0.0` |
+| Volunteer Management | `volunteermanagementos` | `1.1.3.4` | `1.2.0.0` |
+
+Keep building on top of these versions. Increase the build or revision number for your own releases, and don't set a version lower than the open-source version.
 
 ## Migration flow
 
