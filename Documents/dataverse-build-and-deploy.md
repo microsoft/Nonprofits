@@ -71,6 +71,9 @@ dotnet build --configuration Release
 ```
 This will build the solution and prepare files for deployment to your Power Platform environment.
 
+### 🔢 **Solution Versions**
+Builds from this repository use version ranges that are higher than the last AppSource release: `NonprofitCore` 3.2.0.0, `SocialImpactFundraising`, `SocialImpactGrants`, and `SocialImpactOutcomes` 1.1.0.0, and `volunteermanagementos` 1.2.0.0. The version is set in each solution's `Solution/Other/Solution.xml`. Keep building on top of these versions, and don't lower them. For details, see [Open-source version ranges](ppac-to-github-migration.md#open-source-version-ranges).
+
 ### 📂 **Solution Files Location**
 - **Unmanaged Solution**: *SOLUTION_NAME.zip* is created in `bin/Debug`.
 - **Managed Solution**: *SOLUTION_NAME_managed.zip* is created in `bin/Release`.
