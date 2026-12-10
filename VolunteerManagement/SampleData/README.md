@@ -18,21 +18,21 @@ people. The data is a Configuration Migration Tool export, in English and in Fre
 
 Both languages use the same record IDs. Import only one language into an environment.
 
-The data has 117 records:
+The data has 105 records:
 
 | Table | Records |
 |---|---|
 | Contact (`contact`) | 14 |
 | Engagement Opportunity (`msnfp_engagementopportunity`) | 4 |
-| Engagement Opportunity Schedule (`msnfp_engagementopportunityschedule`) | 12 |
+| Engagement Opportunity Schedule (`msnfp_engagementopportunityschedule`) | 10 |
 | Engagement Opportunity Participant Qualification (`msnfp_engagementopportunityparticipantqual`) | 2 |
 | Engagement Opportunity Preference (`msnfp_engagementopportunitypreference`) | 2 |
 | Engagement Opportunity Setting (`msnfp_engagementopportunitysetting`) | 5 |
 | Group (`msnfp_group`) | 3 |
 | Group Membership (`msnfp_groupmembership`) | 16 |
-| Message (`msnfp_message`) | 5 |
-| Participation (`msnfp_participation`) | 27 |
-| Participation Schedule (`msnfp_participationschedule`) | 17 |
+| Message (`msnfp_message`) | 4 |
+| Participation (`msnfp_participation`) | 20 |
+| Participation Schedule (`msnfp_participationschedule`) | 15 |
 | Preference Type (`msnfp_preferencetype`) | 3 |
 | Qualification Type (`msnfp_qualificationtype`) | 7 |
 
@@ -41,6 +41,21 @@ the sample data has no records for them.
 
 The records don't include an owner or a "created by" user. When you import them, the user who runs
 the import becomes the owner. The messages don't include a sender.
+
+None of the engagement opportunities are imported as closed, and all of them use shifts. If you want
+a closed engagement opportunity for your demo, close Hawthorne Garden Day in the app after the import.
+
+### What happens during the import
+
+The import runs the normal Volunteer Management plug-ins, the same as when a user creates the records
+in the app. As a result, the import also creates some records that aren't in the sample data:
+
+- A "Thank you for Signing Up" message and an email activity for each of the 5 volunteers who signed
+  up for Environment Education Day Instructors. The emails go to made-up contoso.com addresses. By
+  default the emails are only marked as sent, not actually sent. They're sent only if the
+  Enable Volunteer Email (`msnfp_EnableVolunteerEmailing`) environment variable is set to `yes`.
+- Public engagement opportunity records for the engagement opportunities that are published to the web.
+- Updated counts on engagement opportunities, shifts, and contacts, such as the number of participants.
 
 ## Prerequisites
 

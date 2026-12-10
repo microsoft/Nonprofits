@@ -812,7 +812,7 @@
         <field name="msnfp_countdown" value="-17.00" />
         <field name="createdon" value="2021-06-04T18:18:35.0000000Z" />
         <field name="msnfp_engagementopportunityid" value="bc681041-61c5-eb11-bacd-000d3a9abd61" />
-        <field name="msnfp_engagementopportunitystatus" value="844060004" />
+        <field name="msnfp_engagementopportunitystatus" value="844060003" />
         <field name="msnfp_engagementopportunitytitle" value="Journée de jardinage de Herblay" />
         <field name="msnfp_filledshifts" value="6" />
         <field name="msnfp_location" value="Jardin de l’école primaire de Herblay" />
@@ -826,7 +826,7 @@
         <field name="msnfp_number" value="7" />
         <field name="msnfp_publicaddress" value="True" />
         <field name="msnfp_publiccity" value="True" />
-        <field name="msnfp_shifts" value="False" />
+        <field name="msnfp_shifts" value="True" />
         <field name="msnfp_shortdescription" value="Des travaux seront effectués pour remettre en état le jardin de Herblay et le préparer pour une nouvelle saison." />
         <field name="msnfp_startingdate" value="2021-05-21T07:00:00.0000000Z" />
         <field name="msnfp_stateprovince" value="PA" />
@@ -896,29 +896,6 @@
   </entity>
   <entity name="msnfp_engagementopportunityschedule" displayname="Engagement Opportunity Schedule">
     <records>
-      <record id="94dc6aec-5ec4-eb11-bacc-000d3a1feb2e">
-        <field name="createdon" value="2021-06-04T13:51:21.0000000Z" />
-        <field name="msnfp_engagementopportunityscheduleid" value="94dc6aec-5ec4-eb11-bacc-000d3a1feb2e" />
-        <field name="msnfp_maximum" value="0" />
-        <field name="msnfp_minimum" value="0" />
-        <field name="modifiedon" value="2021-06-04T18:18:06.0000000Z" />
-        <field name="msnfp_number" value="0" />
-        <field name="msnfp_engagementopportunityschedule" value=" - " />
-        <field name="statecode" value="0" />
-        <field name="statecode" value="0" />
-        <field name="statuscode" value="1" />
-      </record>
-      <record id="a9be41ef-3bc5-eb11-bacd-000d3a9abd61">
-        <field name="createdon" value="2021-06-04T13:51:18.0000000Z" />
-        <field name="msnfp_engagementopportunityscheduleid" value="a9be41ef-3bc5-eb11-bacd-000d3a9abd61" />
-        <field name="msnfp_maximum" value="0" />
-        <field name="msnfp_minimum" value="0" />
-        <field name="modifiedon" value="2021-06-04T18:18:06.0000000Z" />
-        <field name="msnfp_number" value="0" />
-        <field name="msnfp_engagementopportunityschedule" value=" - " />
-        <field name="statecode" value="0" />
-        <field name="statuscode" value="1" />
-      </record>
       <record id="0f9a799c-5dc5-eb11-bacd-000d3a9abd61">
         <field name="createdon" value="2021-06-04T17:52:22.0000000Z" />
         <field name="msnfp_effectiveto" value="2021-06-16T19:00:00.0000000Z" />
@@ -1796,98 +1773,6 @@
         <field name="timezoneruleversionnumber" value="0" />
         <field name="to" value="" />
       </record>
-      <record id="f855d242-7bc5-eb11-bacd-000d3a9abd61">
-        <field name="activityid" value="f855d242-7bc5-eb11-bacd-000d3a9abd61" />
-        <field name="statecode" value="1" />
-        <field name="activitytypecode" value="msnfp_message" />
-        <field name="actualend" value="2021-06-04T21:24:42.0000000Z" />
-        <field name="msnfp_autocomplete" value="True" />
-        <field name="bcc" value="" lookupentity="" lookupentityname="">
-          <activitypointerrecords id="fe55d242-7bc5-eb11-bacd-000d3a9abd61">
-            <field name="partyid" value="04745333-c4c3-eb11-8235-000d3a538ee7" lookupentity="contact" lookupentityname="Hailey Clark" />
-            <field name="activityid" value="f855d242-7bc5-eb11-bacd-000d3a9abd61" lookupentity="activitypointer" />
-            <field name="participationtypemask" value="4" />
-            <field name="instancetypecode" value="0" />
-            <field name="donotemail" value="False" />
-            <field name="donotfax" value="False" />
-            <field name="donotpostalmail" value="False" />
-            <field name="donotphone" value="False" />
-            <field name="ispartydeleted" value="False" />
-            <field name="activitypartyid" value="fe55d242-7bc5-eb11-bacd-000d3a9abd61" />
-          </activitypointerrecords>
-          <activitypointerrecords id="fd55d242-7bc5-eb11-bacd-000d3a9abd61">
-            <field name="partyid" value="ee735333-c4c3-eb11-8235-000d3a538ee7" lookupentity="contact" lookupentityname="Henry Ross" />
-            <field name="activityid" value="f855d242-7bc5-eb11-bacd-000d3a9abd61" lookupentity="activitypointer" />
-            <field name="participationtypemask" value="4" />
-            <field name="instancetypecode" value="0" />
-            <field name="donotemail" value="False" />
-            <field name="donotfax" value="False" />
-            <field name="donotpostalmail" value="False" />
-            <field name="donotphone" value="False" />
-            <field name="ispartydeleted" value="False" />
-            <field name="activitypartyid" value="fd55d242-7bc5-eb11-bacd-000d3a9abd61" />
-          </activitypointerrecords>
-          <activitypointerrecords id="fc55d242-7bc5-eb11-bacd-000d3a9abd61">
-            <field name="partyid" value="f6735333-c4c3-eb11-8235-000d3a538ee7" lookupentity="contact" lookupentityname="Jacob Hancock" />
-            <field name="activityid" value="f855d242-7bc5-eb11-bacd-000d3a9abd61" lookupentity="activitypointer" />
-            <field name="participationtypemask" value="4" />
-            <field name="instancetypecode" value="0" />
-            <field name="donotemail" value="False" />
-            <field name="donotfax" value="False" />
-            <field name="donotpostalmail" value="False" />
-            <field name="donotphone" value="False" />
-            <field name="ispartydeleted" value="False" />
-            <field name="activitypartyid" value="fc55d242-7bc5-eb11-bacd-000d3a9abd61" />
-          </activitypointerrecords>
-          <activitypointerrecords id="fb55d242-7bc5-eb11-bacd-000d3a9abd61">
-            <field name="partyid" value="06745333-c4c3-eb11-8235-000d3a538ee7" lookupentity="contact" lookupentityname="Laure Claasen" />
-            <field name="activityid" value="f855d242-7bc5-eb11-bacd-000d3a9abd61" lookupentity="activitypointer" />
-            <field name="participationtypemask" value="4" />
-            <field name="instancetypecode" value="0" />
-            <field name="donotemail" value="False" />
-            <field name="donotfax" value="False" />
-            <field name="donotpostalmail" value="False" />
-            <field name="donotphone" value="False" />
-            <field name="ispartydeleted" value="False" />
-            <field name="activitypartyid" value="fb55d242-7bc5-eb11-bacd-000d3a9abd61" />
-          </activitypointerrecords>
-          <activitypointerrecords id="fa55d242-7bc5-eb11-bacd-000d3a9abd61">
-            <field name="partyid" value="fa735333-c4c3-eb11-8235-000d3a538ee7" lookupentity="contact" lookupentityname="Luus Van Hoogstraten" />
-            <field name="activityid" value="f855d242-7bc5-eb11-bacd-000d3a9abd61" lookupentity="activitypointer" />
-            <field name="participationtypemask" value="4" />
-            <field name="instancetypecode" value="0" />
-            <field name="donotemail" value="False" />
-            <field name="donotfax" value="False" />
-            <field name="donotpostalmail" value="False" />
-            <field name="donotphone" value="False" />
-            <field name="ispartydeleted" value="False" />
-            <field name="activitypartyid" value="fa55d242-7bc5-eb11-bacd-000d3a9abd61" />
-          </activitypointerrecords>
-        </field>
-        <field name="cc" value="" />
-        <field name="customers" value="" />
-        <field name="createdon" value="2021-06-04T21:24:37.0000000Z" />
-        <field name="deliveryprioritycode" value="1" />
-        <field name="description" value="Merci pour votre candidature." />
-        <field name="isbilled" value="False" />
-        <field name="ismapiprivate" value="False" />
-        <field name="isregularactivity" value="True" />
-        <field name="isworkflowcreated" value="False" />
-        <field name="modifiedon" value="2021-06-04T21:24:42.0000000Z" />
-        <field name="leftvoicemail" value="False" />
-        <field name="optionalattendees" value="" />
-        <field name="organizer" value="" />
-        <field name="partners" value="" />
-        <field name="prioritycode" value="1" />
-        <field name="instancetypecode" value="0" />
-        <field name="regardingobjectid" value="5fe4c34e-67c4-eb11-bacc-000d3a1feb2e" lookupentity="msnfp_engagementopportunity" lookupentityname="Environment Education Day Instructors" />
-        <field name="requiredattendees" value="" />
-        <field name="resources" value="" />
-        <field name="statuscode" value="2" />
-        <field name="subject" value="Merci de vous être inscrit." />
-        <field name="timezoneruleversionnumber" value="0" />
-        <field name="to" value="" />
-      </record>
     </records>
     <m2mrelationships />
   </entity>
@@ -1938,36 +1823,6 @@
         <field name="statecode" value="0" />
         <field name="statuscode" value="1" />
         <field name="msnfp_volunteergroupid" value="80a4fb78-cdc3-eb11-bacc-000d3a1feb2e" lookupentity="msnfp_group" lookupentityname="Morning Gardeners" />
-      </record>
-      <record id="4a4e6973-f5be-eb11-8236-000d3a571063">
-        <field name="createdon" value="2021-06-04T10:51:47.0000000Z" />
-        <field name="msnfp_hours" value="4.0000000000" />
-        <field name="modifiedon" value="2021-06-04T13:41:04.0000000Z" />
-        <field name="msnfp_participationid" value="4a4e6973-f5be-eb11-8236-000d3a571063" />
-        <field name="msnfp_status" value="844060002" />
-        <field name="msnfp_participationtitle" value="Théodore Quenneville - Soupe populaire" />
-        <field name="statecode" value="0" />
-        <field name="statuscode" value="1" />
-      </record>
-      <record id="4ba05a37-10bf-eb11-8236-000d3a5714d9">
-        <field name="createdon" value="2021-06-04T10:51:47.0000000Z" />
-        <field name="msnfp_hours" value="2.0000000000" />
-        <field name="modifiedon" value="2021-06-04T13:41:12.0000000Z" />
-        <field name="msnfp_participationid" value="4ba05a37-10bf-eb11-8236-000d3a5714d9" />
-        <field name="msnfp_status" value="844060002" />
-        <field name="msnfp_participationtitle" value="Philippe Aubry - Programme de parrainage" />
-        <field name="statecode" value="0" />
-        <field name="statuscode" value="1" />
-      </record>
-      <record id="a0060ad1-21bf-eb11-8236-000d3a5714d9">
-        <field name="createdon" value="2021-06-04T10:51:48.0000000Z" />
-        <field name="msnfp_hours" value="2.0000000000" />
-        <field name="modifiedon" value="2021-06-04T13:41:12.0000000Z" />
-        <field name="msnfp_participationid" value="a0060ad1-21bf-eb11-8236-000d3a5714d9" />
-        <field name="msnfp_status" value="844060002" />
-        <field name="msnfp_participationtitle" value="Lorie Bizier - Programme de parrainage" />
-        <field name="statecode" value="0" />
-        <field name="statuscode" value="1" />
       </record>
       <record id="288f8b2b-5fc5-eb11-bacd-000d3a9abd61">
         <field name="msnfp_contactid" value="08745333-c4c3-eb11-8235-000d3a538ee7" lookupentity="contact" lookupentityname="Anthony Ivanov" />
@@ -2161,43 +2016,6 @@
         <field name="statuscode" value="1" />
         <field name="msnfp_volunteergroupid" value="a02e2a85-cdc3-eb11-bacc-000d3a1feb2e" lookupentity="msnfp_group" lookupentityname="Hawthorne Elementary" />
       </record>
-      <record id="4f47df8a-8bc4-eb11-bacc-000d3a9d2327">
-        <field name="createdon" value="2021-06-04T10:51:47.0000000Z" />
-        <field name="msnfp_hours" value="0.0000000000" />
-        <field name="modifiedon" value="2021-06-04T13:41:12.0000000Z" />
-        <field name="msnfp_participationid" value="4f47df8a-8bc4-eb11-bacc-000d3a9d2327" />
-        <field name="msnfp_status" value="844060002" />
-        <field name="msnfp_participationtitle" value="Philippe Aubry - Préparation des repas" />
-        <field name="statecode" value="0" />
-        <field name="statuscode" value="1" />
-      </record>
-      <record id="5bf9b6e8-8cc4-eb11-bacc-000d3a9d2327">
-        <field name="createdon" value="2021-06-04T10:51:47.0000000Z" />
-        <field name="modifiedon" value="2021-06-04T13:41:04.0000000Z" />
-        <field name="msnfp_participationid" value="5bf9b6e8-8cc4-eb11-bacc-000d3a9d2327" />
-        <field name="msnfp_status" value="844060002" />
-        <field name="msnfp_participationtitle" value="Lorie Bizier - Préparation des repas" />
-        <field name="statecode" value="0" />
-        <field name="statuscode" value="1" />
-      </record>
-      <record id="37fe9c00-8dc4-eb11-bacc-000d3a9d2327">
-        <field name="createdon" value="2021-06-04T10:51:48.0000000Z" />
-        <field name="modifiedon" value="2021-06-04T13:41:04.0000000Z" />
-        <field name="msnfp_participationid" value="37fe9c00-8dc4-eb11-bacc-000d3a9d2327" />
-        <field name="msnfp_status" value="844060002" />
-        <field name="msnfp_participationtitle" value="Christian Pelland - Préparation des repas" />
-        <field name="statecode" value="0" />
-        <field name="statuscode" value="1" />
-      </record>
-      <record id="692b0926-91c4-eb11-bacc-000d3a9d2327">
-        <field name="createdon" value="2021-06-04T10:51:48.0000000Z" />
-        <field name="modifiedon" value="2021-06-04T13:41:12.0000000Z" />
-        <field name="msnfp_participationid" value="692b0926-91c4-eb11-bacc-000d3a9d2327" />
-        <field name="msnfp_status" value="844060002" />
-        <field name="msnfp_participationtitle" value="Loriane Sylvain - Préparation des repas" />
-        <field name="statecode" value="0" />
-        <field name="statuscode" value="1" />
-      </record>
     </records>
     <m2mrelationships />
   </entity>
@@ -2240,16 +2058,6 @@
         <field name="msnfp_participationid" value="4dbd08b7-dfc3-eb11-bacc-000d3a1feb2e" lookupentity="msnfp_participation" lookupentityname="Umar Javaid - Invasive Species Removal" />
         <field name="msnfp_participationscheduleid" value="00d9dbe6-5ec5-eb11-bacd-000d3a9abd61" />
         <field name="msnfp_schedulestatus" value="335940000" />
-        <field name="statecode" value="0" />
-        <field name="statuscode" value="1" />
-      </record>
-      <record id="0c584f54-5fc5-eb11-bacd-000d3a9abd61">
-        <field name="createdon" value="2021-06-04T18:04:46.0000000Z" />
-        <field name="msnfp_engagementopportunityscheduleid" value="fd6d98af-5dc5-eb11-bacd-000d3a9abd61" lookupentity="msnfp_engagementopportunityschedule" lookupentityname="Afternoon - Invasive Species Removal" />
-        <field name="modifiedon" value="2021-06-04T18:04:54.0000000Z" />
-        <field name="msnfp_participationid" value="288f8b2b-5fc5-eb11-bacd-000d3a9abd61" lookupentity="msnfp_participation" lookupentityname="Anthony Ivanov - Invasive Species Removal" />
-        <field name="msnfp_participationscheduleid" value="0c584f54-5fc5-eb11-bacd-000d3a9abd61" />
-        <field name="msnfp_schedulestatus" value="335940003" />
         <field name="statecode" value="0" />
         <field name="statuscode" value="1" />
       </record>
@@ -2367,17 +2175,6 @@
         <field name="msnfp_participationid" value="4773d8cf-62c5-eb11-bacd-000d3a9abd61" lookupentity="msnfp_participation" lookupentityname="Femke Van Vossen - Hawthorne Garden Day" />
         <field name="msnfp_participationscheduleid" value="d8c1ace0-62c5-eb11-bacd-000d3a9abd61" />
         <field name="msnfp_schedulestatus" value="335940001" />
-        <field name="statecode" value="0" />
-        <field name="statuscode" value="1" />
-      </record>
-      <record id="c7ef89e7-62c5-eb11-bacd-000d3a9abd61">
-        <field name="createdon" value="2021-06-04T18:30:21.0000000Z" />
-        <field name="msnfp_engagementopportunityscheduleid" value="bd681041-61c5-eb11-bacd-000d3a9abd61" lookupentity="msnfp_engagementopportunityschedule" lookupentityname="Default Shift - Hawthorne Garden Day" />
-        <field name="modifiedon" value="2021-06-04T19:13:23.0000000Z" />
-        <field name="msnfp_name" value="Jules Belin - Shift par défaut - Journée de jardinage de Herblay" />
-        <field name="msnfp_participationid" value="c6ef89e7-62c5-eb11-bacd-000d3a9abd61" lookupentity="msnfp_participation" lookupentityname="Henry Ross - Hawthorne Garden Day" />
-        <field name="msnfp_participationscheduleid" value="c7ef89e7-62c5-eb11-bacd-000d3a9abd61" />
-        <field name="msnfp_schedulestatus" value="335940003" />
         <field name="statecode" value="0" />
         <field name="statuscode" value="1" />
       </record>
