@@ -182,28 +182,55 @@
       <relationship name="msnfp_contact_assistants" manyToMany="true" relatedEntityName="msnfp_contact_assistants" m2mTargetEntity="contact" m2mTargetEntityPrimaryKey="contactid" />
     </relationships>
   </entity>
-  <entity name="msnfp_availability" displayname="Availability" etc="10304" primaryidfield="msnfp_availabilityid" primarynamefield="msnfp_availabilitytitle" disableplugins="false">
+  <entity name="msnfp_qualificationtype" displayname="Qualification Type" etc="10355" primaryidfield="msnfp_qualificationtypeid" primarynamefield="msnfp_qualificationtypetitle" disableplugins="false">
     <fields>
-      <field displayname="Availability" name="msnfp_availabilityid" type="guid" primaryKey="true" />
-      <field displayname="Availability Title" name="msnfp_availabilitytitle" type="string" customfield="true" />
-      <field displayname="Contact" name="msnfp_contactid" type="entityreference" lookupType="contact" customfield="true" />
       <field displayname="Created On" name="createdon" type="datetime" />
-      <field displayname="Effective From" name="msnfp_effectivefrom" type="datetime" customfield="true" />
-      <field displayname="Effective To" name="msnfp_effectiveto" type="datetime" customfield="true" />
-      <field displayname="End Period" name="msnfp_endperiod" type="datetime" customfield="true" />
-      <field displayname="Hours per Day" name="msnfp_hoursperday" type="decimal" customfield="true" />
       <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
       <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Qualification Type" name="msnfp_qualificationtypeid" type="guid" primaryKey="true" />
+      <field displayname="Qualification Type Title" name="msnfp_qualificationtypetitle" type="string" customfield="true" />
       <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
-      <field displayname="Start Period" name="msnfp_startperiod" type="datetime" customfield="true" />
       <field displayname="Status" name="statecode" type="state" />
       <field displayname="Status Reason" name="statuscode" type="status" />
       <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
-      <field displayname="Total Hours" name="msnfp_totalhours" type="decimal" customfield="true" />
       <field displayname="Type" name="msnfp_type" type="optionsetvalue" customfield="true" />
       <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
       <field displayname="Version Number" name="versionnumber" type="bigint" />
-      <field displayname="Working Days" name="msnfp_workingdays" type="optionsetvaluecollection" customfield="true" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_preferencetype" displayname="Preference Type" etc="10422" primaryidfield="msnfp_preferencetypeid" primarynamefield="msnfp_preferencetypetitle" disableplugins="false">
+    <fields>
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Preference Type" name="msnfp_preferencetypeid" type="guid" primaryKey="true" />
+      <field displayname="Preference Type Title" name="msnfp_preferencetypetitle" type="string" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Type" name="msnfp_type" type="optionsetvalue" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_group" displayname="Group" etc="10418" primaryidfield="msnfp_groupid" primarynamefield="msnfp_groupname" disableplugins="false">
+    <fields>
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Description" name="msnfp_description" type="string" customfield="true" />
+      <field displayname="Group" name="msnfp_groupid" type="guid" primaryKey="true" />
+      <field displayname="Group Name" name="msnfp_groupname" type="string" customfield="true" />
+      <field displayname="Group Type" name="msnfp_grouptype" type="optionsetvalue" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
     </fields>
     <relationships />
   </entity>
@@ -261,6 +288,31 @@
       <field displayname="Virtual Engagement Url" name="msnfp_virtualengagementurl" type="bool" customfield="true" />
       <field displayname="Work Item" name="msnfp_workitemid" type="entityreference" lookupType="msnfp_workitem" customfield="true" />
       <field displayname="ZIP/Postal Code" name="msnfp_zippostalcode" type="string" customfield="true" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_availability" displayname="Availability" etc="10304" primaryidfield="msnfp_availabilityid" primarynamefield="msnfp_availabilitytitle" disableplugins="false">
+    <fields>
+      <field displayname="Availability" name="msnfp_availabilityid" type="guid" primaryKey="true" />
+      <field displayname="Availability Title" name="msnfp_availabilitytitle" type="string" customfield="true" />
+      <field displayname="Contact" name="msnfp_contactid" type="entityreference" lookupType="contact" customfield="true" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Effective From" name="msnfp_effectivefrom" type="datetime" customfield="true" />
+      <field displayname="Effective To" name="msnfp_effectiveto" type="datetime" customfield="true" />
+      <field displayname="End Period" name="msnfp_endperiod" type="datetime" customfield="true" />
+      <field displayname="Hours per Day" name="msnfp_hoursperday" type="decimal" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Start Period" name="msnfp_startperiod" type="datetime" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Total Hours" name="msnfp_totalhours" type="decimal" customfield="true" />
+      <field displayname="Type" name="msnfp_type" type="optionsetvalue" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+      <field displayname="Working Days" name="msnfp_workingdays" type="optionsetvaluecollection" customfield="true" />
     </fields>
     <relationships />
   </entity>
@@ -354,24 +406,6 @@
       <field displayname="Status Reason" name="statuscode" type="status" />
       <field displayname="Subject" name="msnfp_messagesubject" type="string" customfield="true" />
       <field displayname="Text" name="msnfp_messagetext" type="string" customfield="true" />
-      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
-      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
-      <field displayname="Version Number" name="versionnumber" type="bigint" />
-    </fields>
-    <relationships />
-  </entity>
-  <entity name="msnfp_group" displayname="Group" etc="10418" primaryidfield="msnfp_groupid" primarynamefield="msnfp_groupname" disableplugins="false">
-    <fields>
-      <field displayname="Created On" name="createdon" type="datetime" />
-      <field displayname="Description" name="msnfp_description" type="string" customfield="true" />
-      <field displayname="Group" name="msnfp_groupid" type="guid" primaryKey="true" />
-      <field displayname="Group Name" name="msnfp_groupname" type="string" customfield="true" />
-      <field displayname="Group Type" name="msnfp_grouptype" type="optionsetvalue" customfield="true" />
-      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
-      <field displayname="Modified On" name="modifiedon" type="datetime" />
-      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
-      <field displayname="Status" name="statecode" type="state" />
-      <field displayname="Status Reason" name="statuscode" type="status" />
       <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
       <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
       <field displayname="Version Number" name="versionnumber" type="bigint" />
@@ -529,23 +563,6 @@
     </fields>
     <relationships />
   </entity>
-  <entity name="msnfp_preferencetype" displayname="Preference Type" etc="10422" primaryidfield="msnfp_preferencetypeid" primarynamefield="msnfp_preferencetypetitle" disableplugins="false">
-    <fields>
-      <field displayname="Created On" name="createdon" type="datetime" />
-      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
-      <field displayname="Modified On" name="modifiedon" type="datetime" />
-      <field displayname="Preference Type" name="msnfp_preferencetypeid" type="guid" primaryKey="true" />
-      <field displayname="Preference Type Title" name="msnfp_preferencetypetitle" type="string" customfield="true" />
-      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
-      <field displayname="Status" name="statecode" type="state" />
-      <field displayname="Status Reason" name="statuscode" type="status" />
-      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
-      <field displayname="Type" name="msnfp_type" type="optionsetvalue" customfield="true" />
-      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
-      <field displayname="Version Number" name="versionnumber" type="bigint" />
-    </fields>
-    <relationships />
-  </entity>
   <entity name="msnfp_publicengagementopportunity" displayname="Public Engagement Opportunity" etc="10423" primaryidfield="msnfp_publicengagementopportunityid" primarynamefield="msnfp_engagementopportunitytitle" disableplugins="false">
     <fields>
       <field displayname="Areas" name="msnfp_areas" type="string" customfield="true" />
@@ -567,23 +584,6 @@
       <field displayname="Status Reason" name="statuscode" type="status" />
       <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
       <field displayname="Type" name="msnfp_typecode" type="optionsetvalue" customfield="true" />
-      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
-      <field displayname="Version Number" name="versionnumber" type="bigint" />
-    </fields>
-    <relationships />
-  </entity>
-  <entity name="msnfp_qualificationtype" displayname="Qualification Type" etc="10355" primaryidfield="msnfp_qualificationtypeid" primarynamefield="msnfp_qualificationtypetitle" disableplugins="false">
-    <fields>
-      <field displayname="Created On" name="createdon" type="datetime" />
-      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
-      <field displayname="Modified On" name="modifiedon" type="datetime" />
-      <field displayname="Qualification Type" name="msnfp_qualificationtypeid" type="guid" primaryKey="true" />
-      <field displayname="Qualification Type Title" name="msnfp_qualificationtypetitle" type="string" customfield="true" />
-      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
-      <field displayname="Status" name="statecode" type="state" />
-      <field displayname="Status Reason" name="statuscode" type="status" />
-      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
-      <field displayname="Type" name="msnfp_type" type="optionsetvalue" customfield="true" />
       <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
       <field displayname="Version Number" name="versionnumber" type="bigint" />
     </fields>
