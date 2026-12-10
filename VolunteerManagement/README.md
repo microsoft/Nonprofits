@@ -28,6 +28,10 @@ If you have the AppSource Volunteer Management solution installed, follow the
 no longer supported; the open-source build installs side-by-side so the AppSource solution can
 then be removed.
 
+## Sample data
+
+To try Volunteer Management with demo records, [import the sample data](./SampleData/README.md).
+
 ## Use
 
 [Use Volunteer Management](https://learn.microsoft.com/en-us/industry/nonprofit/volunteer-management-use).

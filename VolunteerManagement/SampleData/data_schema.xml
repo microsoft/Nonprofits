@@ -1,0 +1,592 @@
+<entities >
+  <entity name="contact" displayname="Contact" etc="2" primaryidfield="contactid" primarynamefield="fullname" disableplugins="false">
+    <fields>
+      <field displayname="Account" name="accountid" type="entityreference" lookupType="account" />
+      <field displayname="Address 1" name="address1_composite" type="string" />
+      <field displayname="Address 1: Address Type" name="address1_addresstypecode" type="optionsetvalue" />
+      <field displayname="Address 1: City" name="address1_city" type="string" />
+      <field displayname="Address 1: Country/Region" name="address1_country" type="string" />
+      <field displayname="Address 1: County" name="address1_county" type="string" />
+      <field displayname="Address 1: Fax" name="address1_fax" type="string" />
+      <field displayname="Address 1: Freight Terms" name="address1_freighttermscode" type="optionsetvalue" />
+      <field displayname="Address 1: ID" name="address1_addressid" type="guid" primaryKey="true" />
+      <field displayname="Address 1: Latitude" name="address1_latitude" type="float" />
+      <field displayname="Address 1: Longitude" name="address1_longitude" type="float" />
+      <field displayname="Address 1: Name" name="address1_name" type="string" />
+      <field displayname="Address 1: Phone" name="address1_telephone1" type="string" />
+      <field displayname="Address 1: Post Office Box" name="address1_postofficebox" type="string" />
+      <field displayname="Address 1: Primary Contact Name" name="address1_primarycontactname" type="string" />
+      <field displayname="Address 1: Shipping Method" name="address1_shippingmethodcode" type="optionsetvalue" />
+      <field displayname="Address 1: State/Province" name="address1_stateorprovince" type="string" />
+      <field displayname="Address 1: Street 1" name="address1_line1" type="string" />
+      <field displayname="Address 1: Street 2" name="address1_line2" type="string" />
+      <field displayname="Address 1: Street 3" name="address1_line3" type="string" />
+      <field displayname="Address 1: Telephone 2" name="address1_telephone2" type="string" />
+      <field displayname="Address 1: Telephone 3" name="address1_telephone3" type="string" />
+      <field displayname="Address 1: UPS Zone" name="address1_upszone" type="string" />
+      <field displayname="Address 1: UTC Offset" name="address1_utcoffset" type="number" />
+      <field displayname="Address 1: ZIP/Postal Code" name="address1_postalcode" type="string" />
+      <field displayname="Address 2" name="address2_composite" type="string" />
+      <field displayname="Address 2: Address Type" name="address2_addresstypecode" type="optionsetvalue" />
+      <field displayname="Address 2: City" name="address2_city" type="string" />
+      <field displayname="Address 2: Country/Region" name="address2_country" type="string" />
+      <field displayname="Address 2: County" name="address2_county" type="string" />
+      <field displayname="Address 2: Fax" name="address2_fax" type="string" />
+      <field displayname="Address 2: Freight Terms" name="address2_freighttermscode" type="optionsetvalue" />
+      <field displayname="Address 2: ID" name="address2_addressid" type="guid" primaryKey="true" />
+      <field displayname="Address 2: Latitude" name="address2_latitude" type="float" />
+      <field displayname="Address 2: Longitude" name="address2_longitude" type="float" />
+      <field displayname="Address 2: Name" name="address2_name" type="string" />
+      <field displayname="Address 2: Post Office Box" name="address2_postofficebox" type="string" />
+      <field displayname="Address 2: Primary Contact Name" name="address2_primarycontactname" type="string" />
+      <field displayname="Address 2: Shipping Method" name="address2_shippingmethodcode" type="optionsetvalue" />
+      <field displayname="Address 2: State/Province" name="address2_stateorprovince" type="string" />
+      <field displayname="Address 2: Street 1" name="address2_line1" type="string" />
+      <field displayname="Address 2: Street 2" name="address2_line2" type="string" />
+      <field displayname="Address 2: Street 3" name="address2_line3" type="string" />
+      <field displayname="Address 2: Telephone 1" name="address2_telephone1" type="string" />
+      <field displayname="Address 2: Telephone 2" name="address2_telephone2" type="string" />
+      <field displayname="Address 2: Telephone 3" name="address2_telephone3" type="string" />
+      <field displayname="Address 2: UPS Zone" name="address2_upszone" type="string" />
+      <field displayname="Address 2: UTC Offset" name="address2_utcoffset" type="number" />
+      <field displayname="Address 2: ZIP/Postal Code" name="address2_postalcode" type="string" />
+      <field displayname="Address 3" name="address3_composite" type="string" />
+      <field displayname="Address 3: Address Type" name="address3_addresstypecode" type="optionsetvalue" />
+      <field displayname="Address 3: City" name="address3_city" type="string" />
+      <field displayname="Address 3: County" name="address3_county" type="string" />
+      <field displayname="Address 3: Fax" name="address3_fax" type="string" />
+      <field displayname="Address 3: Freight Terms" name="address3_freighttermscode" type="optionsetvalue" />
+      <field displayname="Address 3: ID" name="address3_addressid" type="guid" primaryKey="true" />
+      <field displayname="Address 3: Latitude" name="address3_latitude" type="float" />
+      <field displayname="Address 3: Longitude" name="address3_longitude" type="float" />
+      <field displayname="Address 3: Name" name="address3_name" type="string" />
+      <field displayname="Address 3: Post Office Box" name="address3_postofficebox" type="string" />
+      <field displayname="Address 3: Primary Contact Name" name="address3_primarycontactname" type="string" />
+      <field displayname="Address 3: Shipping Method" name="address3_shippingmethodcode" type="optionsetvalue" />
+      <field displayname="Address 3: Telephone1" name="address3_telephone1" type="string" />
+      <field displayname="Address 3: Telephone2" name="address3_telephone2" type="string" />
+      <field displayname="Address 3: Telephone3" name="address3_telephone3" type="string" />
+      <field displayname="Address 3: UPS Zone" name="address3_upszone" type="string" />
+      <field displayname="Address 3: UTC Offset" name="address3_utcoffset" type="number" />
+      <field displayname="Address3: Country/Region" name="address3_country" type="string" />
+      <field displayname="Address3: State/Province" name="address3_stateorprovince" type="string" />
+      <field displayname="Address3: Street 1" name="address3_line1" type="string" />
+      <field displayname="Address3: Street 2" name="address3_line2" type="string" />
+      <field displayname="Address3: Street 3" name="address3_line3" type="string" />
+      <field displayname="Address3: ZIP/Postal Code" name="address3_postalcode" type="string" />
+      <field displayname="Age" name="msnfp_age" type="number" customfield="true" />
+      <field displayname="Aging 30" name="aging30" type="money" />
+      <field displayname="Aging 30 (Base)" name="aging30_base" type="money" />
+      <field displayname="Aging 60" name="aging60" type="money" />
+      <field displayname="Aging 60 (Base)" name="aging60_base" type="money" />
+      <field displayname="Aging 90" name="aging90" type="money" />
+      <field displayname="Aging 90 (Base)" name="aging90_base" type="money" />
+      <field displayname="Anniversary" name="anniversary" type="datetime" />
+      <field displayname="Annual Income" name="annualincome" type="money" />
+      <field displayname="Annual Income (Base)" name="annualincome_base" type="money" />
+      <field displayname="Anonymous?" name="msnfp_anonymous" type="bool" customfield="true" />
+      <field displayname="Assistant" name="assistantname" type="string" />
+      <field displayname="Back Office Customer" name="isbackofficecustomer" type="bool" />
+      <field displayname="Birth Day" name="msnfp_birthday" type="optionsetvalue" customfield="true" />
+      <field displayname="Birth Month" name="msnfp_birthmonth" type="optionsetvalue" customfield="true" />
+      <field displayname="Birth Year" name="msnfp_birthyear" type="number" customfield="true" />
+      <field displayname="Birthday" name="birthdate" type="datetime" />
+      <field displayname="Business Phone" name="telephone1" type="string" />
+      <field displayname="Callback Number" name="callback" type="string" />
+      <field displayname="Company Name" name="parentcustomerid" type="entityreference" lookupType="account|contact" />
+      <field displayname="Company Phone" name="company" type="string" />
+      <field displayname="Contact" name="contactid" type="guid" primaryKey="true" />
+      <field displayname="Contact Account Number" name="msnfp_contactaccountnumber" type="string" customfield="true" />
+      <field displayname="Created By (External Party)" name="createdbyexternalparty" type="entityreference" lookupType="externalparty" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Credit Hold" name="creditonhold" type="bool" />
+      <field displayname="Credit Limit" name="creditlimit" type="money" />
+      <field displayname="Credit Limit (Base)" name="creditlimit_base" type="money" />
+      <field displayname="Currency" name="transactioncurrencyid" type="entityreference" lookupType="transactioncurrency" />
+      <field displayname="Customer Size" name="customersizecode" type="optionsetvalue" />
+      <field displayname="Deceased?" name="msnfp_deceased" type="bool" customfield="true" />
+      <field displayname="Department" name="department" type="string" />
+      <field displayname="Description" name="description" type="string" />
+      <field displayname="Do not allow Bulk Emails" name="donotbulkemail" type="bool" />
+      <field displayname="Do not allow Bulk Mails" name="donotbulkpostalmail" type="bool" />
+      <field displayname="Do not allow Emails" name="donotemail" type="bool" />
+      <field displayname="Do not allow Faxes" name="donotfax" type="bool" />
+      <field displayname="Do not allow Mails" name="donotpostalmail" type="bool" />
+      <field displayname="Do not allow Phone Calls" name="donotphone" type="bool" />
+      <field displayname="Education" name="educationcode" type="optionsetvalue" />
+      <field displayname="Email" name="emailaddress1" type="string" />
+      <field displayname="Email Address 2" name="emailaddress2" type="string" />
+      <field displayname="Email Address 3" name="emailaddress3" type="string" />
+      <field displayname="Employee" name="employeeid" type="string" />
+      <field displayname="Entity Image" name="entityimage" type="imagedata" />
+      <field displayname="Entity Image Id" name="entityimageid" type="guid" />
+      <field displayname="Ethnicity" name="msnfp_ethnicity" type="optionsetvalue" customfield="true" />
+      <field displayname="Exchange Rate" name="exchangerate" type="decimal" />
+      <field displayname="External User Identifier" name="externaluseridentifier" type="string" />
+      <field displayname="Fax" name="fax" type="string" />
+      <field displayname="First Name" name="firstname" type="string" />
+      <field displayname="Follow Email Activity" name="followemail" type="bool" />
+      <field displayname="FTP Site" name="ftpsiteurl" type="string" />
+      <field displayname="Full Name" name="fullname" type="string" />
+      <field displayname="Gender" name="gendercode" type="optionsetvalue" />
+      <field displayname="Government" name="governmentid" type="string" />
+      <field displayname="Has Children" name="haschildrencode" type="optionsetvalue" />
+      <field displayname="Home Phone" name="telephone2" type="string" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Job Title" name="jobtitle" type="string" />
+      <field displayname="Last Date Included in Campaign" name="lastusedincampaign" type="datetime" />
+      <field displayname="Last Name" name="lastname" type="string" />
+      <field displayname="Last On Hold Time" name="lastonholdtime" type="datetime" />
+      <field displayname="Last SLA applied" name="slainvokedid" type="entityreference" lookupType="sla" />
+      <field displayname="Lead Source" name="leadsourcecode" type="optionsetvalue" />
+      <field displayname="Maiden Name" name="msnfp_maidenname" type="string" customfield="true" />
+      <field displayname="Marital Status" name="familystatuscode" type="optionsetvalue" />
+      <field displayname="Marketing Only" name="marketingonly" type="bool" />
+      <field displayname="Master ID" name="masterid" type="entityreference" lookupType="contact" />
+      <field displayname="Merged" name="merged" type="bool" />
+      <field displayname="Middle Name" name="middlename" type="string" />
+      <field displayname="Mobile Phone" name="mobilephone" type="string" />
+      <field displayname="Modified By (External Party)" name="modifiedbyexternalparty" type="entityreference" lookupType="externalparty" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="No. of Children" name="numberofchildren" type="number" />
+      <field displayname="On Hold Time (Minutes)" name="onholdtime" type="number" />
+      <field displayname="Parent Contact" name="parentcontactid" type="entityreference" lookupType="contact" />
+      <field displayname="Participates in Workflow" name="participatesinworkflow" type="bool" />
+      <field displayname="Payment Terms" name="paymenttermscode" type="optionsetvalue" />
+      <field displayname="Preferred Day" name="preferredappointmentdaycode" type="optionsetvalue" />
+      <field displayname="Preferred Method of Contact" name="preferredcontactmethodcode" type="optionsetvalue" />
+      <field displayname="Preferred Time" name="preferredappointmenttimecode" type="optionsetvalue" />
+      <field displayname="Primary Constituent Type" name="msnfp_primaryconstituenttype" type="optionsetvalue" customfield="true" />
+      <field displayname="Process" name="processid" type="guid" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Relationship Type" name="customertypecode" type="optionsetvalue" />
+      <field displayname="Reports To" name="msnfp_reportstoid" type="entityreference" lookupType="contact" customfield="true" />
+      <field displayname="Role" name="accountrolecode" type="optionsetvalue" />
+      <field displayname="Salutation" name="salutation" type="string" />
+      <field displayname="Send Marketing Materials" name="donotsendmm" type="bool" />
+      <field displayname="Shipping Method" name="shippingmethodcode" type="optionsetvalue" />
+      <field displayname="SLA" name="slaid" type="entityreference" lookupType="sla" />
+      <field displayname="Spouse/Partner Name" name="spousesname" type="string" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Suffix" name="suffix" type="string" />
+      <field displayname="Telephone 3" name="telephone3" type="string" />
+      <field displayname="Territory" name="territorycode" type="optionsetvalue" />
+      <field displayname="Time Spent by me" name="timespentbymeonemailandmeetings" type="string" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Total Engagement Hours" name="msnfp_totalengagementhours" type="decimal" customfield="true" />
+      <field displayname="Total Engagements" name="msnfp_totalengagements" type="number" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+    </fields>
+    <relationships>
+      <relationship name="msnfp_contact_assistants" manyToMany="true" relatedEntityName="msnfp_contact_assistants" m2mTargetEntity="contact" m2mTargetEntityPrimaryKey="contactid" />
+    </relationships>
+  </entity>
+  <entity name="msnfp_availability" displayname="Availability" etc="10304" primaryidfield="msnfp_availabilityid" primarynamefield="msnfp_availabilitytitle" disableplugins="false">
+    <fields>
+      <field displayname="Availability" name="msnfp_availabilityid" type="guid" primaryKey="true" />
+      <field displayname="Availability Title" name="msnfp_availabilitytitle" type="string" customfield="true" />
+      <field displayname="Contact" name="msnfp_contactid" type="entityreference" lookupType="contact" customfield="true" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Effective From" name="msnfp_effectivefrom" type="datetime" customfield="true" />
+      <field displayname="Effective To" name="msnfp_effectiveto" type="datetime" customfield="true" />
+      <field displayname="End Period" name="msnfp_endperiod" type="datetime" customfield="true" />
+      <field displayname="Hours per Day" name="msnfp_hoursperday" type="decimal" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Start Period" name="msnfp_startperiod" type="datetime" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Total Hours" name="msnfp_totalhours" type="decimal" customfield="true" />
+      <field displayname="Type" name="msnfp_type" type="optionsetvalue" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+      <field displayname="Working Days" name="msnfp_workingdays" type="optionsetvaluecollection" customfield="true" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_engagementopportunity" displayname="Engagement Opportunity" etc="10322" primaryidfield="msnfp_engagementopportunityid" primarynamefield="msnfp_engagementopportunitytitle" disableplugins="false">
+    <fields>
+      <field displayname="Applied Participants" name="msnfp_appliedparticipants" type="number" customfield="true" />
+      <field displayname="Automatically Approve All Applicants" name="msnfp_automaticallyapproveallapplicants" type="bool" customfield="true" />
+      <field displayname="Cancelled Participants" name="msnfp_cancelledparticipants" type="number" customfield="true" />
+      <field displayname="Cancelled Shifts" name="msnfp_cancelledshifts" type="number" customfield="true" />
+      <field displayname="City" name="msnfp_city" type="string" customfield="true" />
+      <field displayname="Completed" name="msnfp_completed" type="number" customfield="true" />
+      <field displayname="Countdown" name="msnfp_countdown" type="decimal" customfield="true" />
+      <field displayname="Country/Region" name="msnfp_country" type="string" customfield="true" />
+      <field displayname="County" name="msnfp_county" type="string" customfield="true" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Delivery Framework" name="msnfp_deliveryframeworkid" type="entityreference" lookupType="msnfp_deliveryframework" customfield="true" />
+      <field displayname="Description" name="msnfp_description" type="string" customfield="true" />
+      <field displayname="Ending Date" name="msnfp_endingdate" type="datetime" customfield="true" />
+      <field displayname="Engagement Opportunity" name="msnfp_engagementopportunityid" type="guid" primaryKey="true" />
+      <field displayname="Engagement Opportunity Status" name="msnfp_engagementopportunitystatus" type="optionsetvalue" customfield="true" />
+      <field displayname="Engagement Opportunity Title" name="msnfp_engagementopportunitytitle" type="string" customfield="true" />
+      <field displayname="Filled Shifts" name="msnfp_filledshifts" type="number" customfield="true" />
+      <field displayname="Geo-Reference" name="msnfp_georeference" type="string" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Latitude" name="msnfp_latitude" type="float" customfield="true" />
+      <field displayname="Location Name" name="msnfp_location" type="string" customfield="true" />
+      <field displayname="Location Type" name="msnfp_locationtype" type="optionsetvalue" customfield="true" />
+      <field displayname="Longitude" name="msnfp_longitude" type="float" customfield="true" />
+      <field displayname="Maximum" name="msnfp_maximum" type="number" customfield="true" />
+      <field displayname="Minimum" name="msnfp_minimum" type="number" customfield="true" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Multiple Days" name="msnfp_multipledays" type="bool" customfield="true" />
+      <field displayname="Needs Review Participants" name="msnfp_needsreviewedparticipants" type="number" customfield="true" />
+      <field displayname="No Show" name="msnfp_noshow" type="number" customfield="true" />
+      <field displayname="Number" name="msnfp_number" type="number" customfield="true" />
+      <field displayname="Operation" name="msnfp_operationid" type="entityreference" lookupType="msnfp_operation" customfield="true" />
+      <field displayname="Primary Contact" name="msnfp_primarycontactid" type="entityreference" lookupType="contact" customfield="true" />
+      <field displayname="Public Address" name="msnfp_publicaddress" type="bool" customfield="true" />
+      <field displayname="Public City " name="msnfp_publiccity" type="bool" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Shifts" name="msnfp_shifts" type="bool" customfield="true" />
+      <field displayname="Short Description" name="msnfp_shortdescription" type="string" customfield="true" />
+      <field displayname="Starting Date" name="msnfp_startingdate" type="datetime" customfield="true" />
+      <field displayname="State/Province" name="msnfp_stateprovince" type="string" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Street 1" name="msnfp_street1" type="string" customfield="true" />
+      <field displayname="Street 2" name="msnfp_street2" type="string" customfield="true" />
+      <field displayname="Street 3" name="msnfp_street3" type="string" customfield="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Type" name="msnfp_type" type="optionsetvalue" customfield="true" />
+      <field displayname="URL" name="msnfp_url" type="string" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+      <field displayname="Virtual Engagement Url" name="msnfp_virtualengagementurl" type="bool" customfield="true" />
+      <field displayname="Work Item" name="msnfp_workitemid" type="entityreference" lookupType="msnfp_workitem" customfield="true" />
+      <field displayname="ZIP/Postal Code" name="msnfp_zippostalcode" type="string" customfield="true" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_engagementopportunityparticipantqual" displayname="Engagement Opportunity Participant Qualification" etc="10323" primaryidfield="msnfp_engagementopportunityparticipantqualid" primarynamefield="msnfp_engagementopportunityparticipantquatitle" disableplugins="false">
+    <fields>
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Description" name="msnfp_description" type="string" customfield="true" />
+      <field displayname="Engagement Opportunity" name="msnfp_engagementopportunityid" type="entityreference" lookupType="msnfp_engagementopportunity" customfield="true" />
+      <field displayname="Engagement Opportunity Participant Qualification" name="msnfp_engagementopportunityparticipantquatitle" type="string" customfield="true" />
+      <field displayname="Engagement Opportunity Participant Qualification" name="msnfp_engagementopportunityparticipantqualid" type="guid" primaryKey="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Is Required" name="msnfp_isrequired" type="bool" customfield="true" />
+      <field displayname="Maximum" name="msnfp_maximum" type="number" customfield="true" />
+      <field displayname="Min # of Participants" name="msnfp_minimum" type="number" customfield="true" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Number" name="msnfp_number" type="number" customfield="true" />
+      <field displayname="Proficiency" name="msnfp_proficiency" type="optionsetvalue" customfield="true" />
+      <field displayname="Qualification Type" name="msnfp_qualificationtypeid" type="entityreference" lookupType="msnfp_qualificationtype" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Type" name="msnfp_type" type="optionsetvalue" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_engagementopportunitypreference" displayname="Engagement Opportunity Preference" etc="10416" primaryidfield="msnfp_engagementopportunitypreferenceid" primarynamefield="msnfp_engagementopportunitypreferencestitle" disableplugins="false">
+    <fields>
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Description" name="msnfp_description" type="string" customfield="true" />
+      <field displayname="Engagement Opportunity" name="msnfp_engagementopportunityid" type="entityreference" lookupType="msnfp_engagementopportunity" customfield="true" />
+      <field displayname="Engagement Opportunity Preference" name="msnfp_engagementopportunitypreferenceid" type="guid" primaryKey="true" />
+      <field displayname="Engagement Opportunity Preferences Title" name="msnfp_engagementopportunitypreferencestitle" type="string" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Preference Type" name="msnfp_preferencetypeid" type="entityreference" lookupType="msnfp_preferencetype" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_engagementopportunityschedule" displayname="Engagement Opportunity Schedule" etc="10324" primaryidfield="msnfp_engagementopportunityscheduleid" primarynamefield="msnfp_engagementopportunityschedule" disableplugins="false">
+    <fields>
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="End Date" name="msnfp_effectiveto" type="datetime" customfield="true" />
+      <field displayname="End Period" name="msnfp_endperiod" type="datetime" customfield="true" />
+      <field displayname="Engagement Opportunity" name="msnfp_engagementopportunity" type="entityreference" lookupType="msnfp_engagementopportunity" customfield="true" />
+      <field displayname="Engagement Opportunity Schedule" name="msnfp_engagementopportunityscheduleid" type="guid" primaryKey="true" />
+      <field displayname="Hours" name="msnfp_hours" type="decimal" customfield="true" />
+      <field displayname="Hours per Day" name="msnfp_hoursperday" type="decimal" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Max # of Participants" name="msnfp_maximum" type="number" customfield="true" />
+      <field displayname="Min # of Participants" name="msnfp_minimum" type="number" customfield="true" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Number" name="msnfp_number" type="number" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Shift Name" name="msnfp_shiftname" type="string" customfield="true" />
+      <field displayname="Shift Title" name="msnfp_engagementopportunityschedule" type="string" customfield="true" />
+      <field displayname="Start Date" name="msnfp_effectivefrom" type="datetime" customfield="true" />
+      <field displayname="Start Period" name="msnfp_startperiod" type="datetime" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Total Hours" name="msnfp_totalhours" type="decimal" customfield="true" />
+      <field displayname="Type" name="msnfp_type" type="optionsetvalue" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+      <field displayname="Working Days" name="msnfp_workingdays" type="optionsetvaluecollection" customfield="true" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_engagementopportunitysetting" displayname="Engagement Opportunity Setting" etc="10417" primaryidfield="msnfp_engagementopportunitysettingid" primarynamefield="msnfp_name" disableplugins="false">
+    <fields>
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Engagement Opportunity" name="msnfp_engagementopportunityid" type="entityreference" lookupType="msnfp_engagementopportunity" customfield="true" />
+      <field displayname="Engagement Opportunity Setting" name="msnfp_engagementopportunitysettingid" type="guid" primaryKey="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Name" name="msnfp_name" type="string" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Send To " name="msnfp_messagesendtotype" type="optionsetvalue" customfield="true" />
+      <field displayname="Send When" name="msnfp_messagewhensenttype" type="optionsetvalue" customfield="true" />
+      <field displayname="Setting Type" name="msnfp_settingtype" type="optionsetvalue" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Subject" name="msnfp_messagesubject" type="string" customfield="true" />
+      <field displayname="Text" name="msnfp_messagetext" type="string" customfield="true" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_group" displayname="Group" etc="10418" primaryidfield="msnfp_groupid" primarynamefield="msnfp_groupname" disableplugins="false">
+    <fields>
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Description" name="msnfp_description" type="string" customfield="true" />
+      <field displayname="Group" name="msnfp_groupid" type="guid" primaryKey="true" />
+      <field displayname="Group Name" name="msnfp_groupname" type="string" customfield="true" />
+      <field displayname="Group Type" name="msnfp_grouptype" type="optionsetvalue" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_groupmembership" displayname="Group Membership" etc="10419" primaryidfield="msnfp_groupmembershipid" primarynamefield="msnfp_groupmembershipname" disableplugins="false">
+    <fields>
+      <field displayname="Contact" name="msnfp_contactid" type="entityreference" lookupType="contact" customfield="true" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Group" name="msnfp_groupid" type="entityreference" lookupType="msnfp_group" customfield="true" />
+      <field displayname="Group Membership" name="msnfp_groupmembershipid" type="guid" primaryKey="true" />
+      <field displayname="Group Membership Name" name="msnfp_groupmembershipname" type="string" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Membership Role" name="msnfp_membershiprole" type="optionsetvalue" customfield="true" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_message" displayname="Message" etc="10420" primaryidfield="activityid" primarynamefield="subject" disableplugins="false">
+    <fields>
+      <field displayname="(Deprecated) Process Stage" name="stageid" type="guid" />
+      <field displayname="(Deprecated) Traversed Path" name="traversedpath" type="string" />
+      <field displayname="Activity" name="activityid" type="guid" primaryKey="true" />
+      <field displayname="Activity Additional Parameters" name="activityadditionalparams" type="string" />
+      <field displayname="Activity Status" name="statecode" type="state" />
+      <field displayname="Activity Type" name="activitytypecode" type="string" />
+      <field displayname="Actual Duration" name="actualdurationminutes" type="number" />
+      <field displayname="Actual End" name="actualend" type="datetime" />
+      <field displayname="Actual Start" name="actualstart" type="datetime" />
+      <field displayname="Auto Complete" name="msnfp_autocomplete" type="bool" customfield="true" />
+      <field displayname="BCC" name="bcc" type="partylist" />
+      <field displayname="CC" name="cc" type="partylist" />
+      <field displayname="Customers" name="customers" type="partylist" />
+      <field displayname="Date Created" name="createdon" type="datetime" />
+      <field displayname="Date Delivery Last Attempted" name="deliverylastattemptedon" type="datetime" />
+      <field displayname="Date Sent" name="senton" type="datetime" />
+      <field displayname="Delay activity processing until" name="postponeactivityprocessinguntil" type="datetime" />
+      <field displayname="Delivery Priority" name="deliveryprioritycode" type="optionsetvalue" />
+      <field displayname="Description" name="description" type="string" />
+      <field displayname="Due Date" name="scheduledend" type="datetime" />
+      <field displayname="Exchange Item ID" name="exchangeitemid" type="string" />
+      <field displayname="Exchange WebLink" name="exchangeweblink" type="string" />
+      <field displayname="From" name="from" type="partylist" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Is Billed" name="isbilled" type="bool" />
+      <field displayname="Is Private" name="ismapiprivate" type="bool" />
+      <field displayname="Is Regular Activity" name="isregularactivity" type="bool" />
+      <field displayname="Is Workflow Created" name="isworkflowcreated" type="bool" />
+      <field displayname="Last On Hold Time" name="lastonholdtime" type="datetime" />
+      <field displayname="Last SLA applied" name="slainvokedid" type="entityreference" lookupType="sla" />
+      <field displayname="Last Updated" name="modifiedon" type="datetime" />
+      <field displayname="Left Voice Mail" name="leftvoicemail" type="bool" />
+      <field displayname="On Hold Time (Minutes)" name="onholdtime" type="number" />
+      <field displayname="Optional Attendees" name="optionalattendees" type="partylist" />
+      <field displayname="Organizer" name="organizer" type="partylist" />
+      <field displayname="Outsource Vendors" name="partners" type="partylist" />
+      <field displayname="Priority" name="prioritycode" type="optionsetvalue" />
+      <field displayname="Process" name="processid" type="guid" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Recurring Instance Type" name="instancetypecode" type="optionsetvalue" />
+      <field displayname="Regarding" name="regardingobjectid" type="entityreference" lookupType="account|contact|interactionforemail|knowledgearticle|knowledgebaserecord|msnfp_award|msnfp_budget|msnfp_creditplan|msnfp_creditrecipient|msnfp_deliveryframework|msnfp_designatedcredit|msnfp_designation|msnfp_designationplan|msnfp_docket|msnfp_donorcommitment|msnfp_education|msnfp_employmenthistory|msnfp_engagementopportunity|msnfp_group|msnfp_objective|msnfp_ofacmatch|msnfp_paymentasset|msnfp_paymentmethod|msnfp_paymentschedule|msnfp_plannedgiving|msnfp_preference|msnfp_recommendation|msnfp_report|msnfp_request|msnfp_review|msnfp_salutation|msnfp_transaction" />
+      <field displayname="Required Attendees" name="requiredattendees" type="partylist" />
+      <field displayname="Resources" name="resources" type="partylist" />
+      <field displayname="Scheduled Duration" name="scheduleddurationminutes" type="number" />
+      <field displayname="Sender's Mailbox" name="sendermailboxid" type="entityreference" lookupType="mailbox" />
+      <field displayname="Series Id" name="seriesid" type="guid" />
+      <field displayname="Service" name="serviceid" type="entityreference" lookupType="*" />
+      <field displayname="SLA" name="slaid" type="entityreference" lookupType="sla" />
+      <field displayname="Social Channel" name="community" type="optionsetvalue" />
+      <field displayname="Sort Date" name="sortdate" type="datetime" />
+      <field displayname="Start Date" name="scheduledstart" type="datetime" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Subject" name="subject" type="string" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="To" name="to" type="partylist" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_participation" displayname="Participation" etc="10344" primaryidfield="msnfp_participationid" primarynamefield="msnfp_participationtitle" disableplugins="false">
+    <fields>
+      <field displayname="Contact" name="msnfp_contactid" type="entityreference" lookupType="contact" customfield="true" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Description" name="msnfp_description" type="string" customfield="true" />
+      <field displayname="End Date" name="msnfp_enddate" type="datetime" customfield="true" />
+      <field displayname="Engagement Opportunity" name="msnfp_engagementopportunityid" type="entityreference" lookupType="msnfp_engagementopportunity" customfield="true" />
+      <field displayname="Hours" name="msnfp_hours" type="decimal" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Participation" name="msnfp_participationid" type="guid" primaryKey="true" />
+      <field displayname="Participation Status" name="msnfp_status" type="optionsetvalue" customfield="true" />
+      <field displayname="Participation Title" name="msnfp_participationtitle" type="string" customfield="true" />
+      <field displayname="Participation Type" name="msnfp_participationtypeid" type="entityreference" lookupType="msnfp_participationtype" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Start Date" name="msnfp_startdate" type="datetime" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+      <field displayname="Volunteer Group" name="msnfp_volunteergroupid" type="entityreference" lookupType="msnfp_group" customfield="true" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_participationschedule" displayname="Participation Schedule" etc="10421" primaryidfield="msnfp_participationscheduleid" primarynamefield="msnfp_name" disableplugins="false">
+    <fields>
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Engagement Opportunity Schedule" name="msnfp_engagementopportunityscheduleid" type="entityreference" lookupType="msnfp_engagementopportunityschedule" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="name" name="msnfp_name" type="string" customfield="true" />
+      <field displayname="Participation" name="msnfp_participationid" type="entityreference" lookupType="msnfp_participation" customfield="true" />
+      <field displayname="Participation Schedule" name="msnfp_participationscheduleid" type="guid" primaryKey="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Schedule Status" name="msnfp_schedulestatus" type="optionsetvalue" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_preference" displayname="Preference" etc="10351" primaryidfield="msnfp_preferenceid" primarynamefield="msnfp_name" disableplugins="false">
+    <fields>
+      <field displayname="Account or Contact" name="msnfp_preference_customer" type="entityreference" lookupType="account|contact" customfield="true" />
+      <field displayname="Confidence" name="msnfp_confidence" type="optionsetvalue" customfield="true" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="End Date" name="msnfp_enddate" type="datetime" customfield="true" />
+      <field displayname="Engagement Interest" name="msnfp_engagementinterest" type="bool" customfield="true" />
+      <field displayname="Engagement Interest Type" name="msnfp_engagementinteresttype" type="optionsetvalue" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Key" name="msnfp_key" type="optionsetvalue" customfield="true" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Name" name="msnfp_name" type="string" customfield="true" />
+      <field displayname="Preference" name="msnfp_preferenceid" type="guid" primaryKey="true" />
+      <field displayname="Priority" name="msnfp_priority" type="number" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Start Date" name="msnfp_startdate" type="datetime" customfield="true" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Value" name="msnfp_value" type="string" customfield="true" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+      <field displayname="Weight" name="msnfp_weight" type="number" customfield="true" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_preferencetype" displayname="Preference Type" etc="10422" primaryidfield="msnfp_preferencetypeid" primarynamefield="msnfp_preferencetypetitle" disableplugins="false">
+    <fields>
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Preference Type" name="msnfp_preferencetypeid" type="guid" primaryKey="true" />
+      <field displayname="Preference Type Title" name="msnfp_preferencetypetitle" type="string" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Type" name="msnfp_type" type="optionsetvalue" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_publicengagementopportunity" displayname="Public Engagement Opportunity" etc="10423" primaryidfield="msnfp_publicengagementopportunityid" primarynamefield="msnfp_engagementopportunitytitle" disableplugins="false">
+    <fields>
+      <field displayname="Areas" name="msnfp_areas" type="string" customfield="true" />
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Description" name="msnfp_description" type="string" customfield="true" />
+      <field displayname="Engagement Opportunity" name="msnfp_engagementopportunityid" type="entityreference" lookupType="msnfp_engagementopportunity" customfield="true" />
+      <field displayname="Engagement Opportunity Title" name="msnfp_engagementopportunitytitle" type="string" customfield="true" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Location" name="msnfp_location" type="string" customfield="true" />
+      <field displayname="Maximum" name="msnfp_maximum" type="number" customfield="true" />
+      <field displayname="Minimum" name="msnfp_minimum" type="number" customfield="true" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Number" name="msnfp_number" type="number" customfield="true" />
+      <field displayname="Public Engagement Opportunity" name="msnfp_publicengagementopportunityid" type="guid" primaryKey="true" />
+      <field displayname="Qualifications" name="msnfp_qualifications" type="string" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status" name="msnfp_statuscode" type="optionsetvalue" customfield="true" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Type" name="msnfp_typecode" type="optionsetvalue" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+  <entity name="msnfp_qualificationtype" displayname="Qualification Type" etc="10355" primaryidfield="msnfp_qualificationtypeid" primarynamefield="msnfp_qualificationtypetitle" disableplugins="false">
+    <fields>
+      <field displayname="Created On" name="createdon" type="datetime" />
+      <field displayname="Import Sequence Number" name="importsequencenumber" type="number" />
+      <field displayname="Modified On" name="modifiedon" type="datetime" />
+      <field displayname="Qualification Type" name="msnfp_qualificationtypeid" type="guid" primaryKey="true" />
+      <field displayname="Qualification Type Title" name="msnfp_qualificationtypetitle" type="string" customfield="true" />
+      <field displayname="Record Created On" name="overriddencreatedon" type="datetime" />
+      <field displayname="Status" name="statecode" type="state" />
+      <field displayname="Status Reason" name="statuscode" type="status" />
+      <field displayname="Time Zone Rule Version Number" name="timezoneruleversionnumber" type="number" />
+      <field displayname="Type" name="msnfp_type" type="optionsetvalue" customfield="true" />
+      <field displayname="UTC Conversion Time Zone Code" name="utcconversiontimezonecode" type="number" />
+      <field displayname="Version Number" name="versionnumber" type="bigint" />
+    </fields>
+    <relationships />
+  </entity>
+</entities>
